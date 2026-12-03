@@ -71,6 +71,9 @@
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="AGREGAR.resx">
+      <DependentUpon>AGREGAR.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="CRUDS.resx">
       <DependentUpon>CRUDS.cs</DependentUpon>
     </EmbeddedResource>
