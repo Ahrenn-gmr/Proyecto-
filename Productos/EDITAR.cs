@@ -17,16 +17,17 @@ namespace Productos
 	/// </summary>
 	public partial class EDITAR : Form
 	{
+		public string Clave { get; set; }
+        public string Nombre { get; set; }
+        public decimal Precio { get; set; }
+        public decimal Descuento { get; set; }
+        public int Stock { get; set; }
+        
+        public bool EsEdicion { get; set; }
+
 		public EDITAR()
 		{
-			//
-			// The InitializeComponent() call is required for Windows Forms designer support.
-			//
 			InitializeComponent();
-			
-			//
-			// TODO: Add constructor code after the InitializeComponent() call.
-			//
 		}
 	}
 }
