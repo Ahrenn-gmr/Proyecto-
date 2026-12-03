@@ -29,5 +29,31 @@ namespace Productos
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void BtnIniciarSesionClick(object sender, EventArgs e)
+		{
+			string usuario, clave;
+			usuario = "cbtis";
+			clave = "217";
+			if (txtUsuario.Text == usuario && txtClave.Text == Convert.ToString(clave)) 
+			{
+				MessageBox.Show("Bienvenid@, " + usuario, "Sesion Iniciada Correctamente :)", MessageBoxButtons.OK, MessageBoxIcon.Information);
+				CRUDS form1 = new CRUDS();
+				form1.Show();
+				this.Hide();
+			}
+			else if(txtUsuario.Text == "" && txtClave.Text == "")
+			{
+				MessageBox.Show("No puede haber campos vacios. Intenta otra vez.", "Campos vacios", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+				txtUsuario.Focus();
+			}
+			else
+			{
+				MessageBox.Show("Los datos introducidos NO son correctos o los escribiste mal.", "Error de Validacion", MessageBoxButtons.OK, MessageBoxIcon.Error);
+				txtUsuario.Clear();
+				txtClave.Clear();
+				txtUsuario.Focus();
+			}
+		}
 	}
 }
