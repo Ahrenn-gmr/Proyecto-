@@ -77,6 +77,9 @@
     <EmbeddedResource Include="CRUDS.resx">
       <DependentUpon>CRUDS.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="EDITAR.resx">
+      <DependentUpon>EDITAR.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="MainForm.resx">
       <DependentUpon>MainForm.cs</DependentUpon>
     </EmbeddedResource>
