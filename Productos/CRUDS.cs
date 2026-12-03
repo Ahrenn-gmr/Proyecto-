@@ -31,12 +31,9 @@ namespace Productos
 		
 		void BtnProductosClick(object sender, EventArgs e)
 		{
-			MessageBox.Show("Estamos bajo mantenimiento :( . Vuelve a intentarlo una vez hayamos hecho algo bien.", "En mantenimiento", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-			this.Close();
-			Application.Exit();
-			// PRODUCTOS productosscreen = new PRODUCTOS();
-			// productosscreen.Show();
-			// this.Hide();
+			Prod productosscreen = new Prod();
+			productosscreen.Show();
+			this.Hide();
 		}
 	}
 }
